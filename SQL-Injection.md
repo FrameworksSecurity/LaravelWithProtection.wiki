@@ -20,7 +20,7 @@ _In this section, you will learn how to protect a post-type application from mal
 
 <a href="https://ibb.co/vPcq8Lr"><img src="https://i.ibb.co/yyNPJgM/sqlinjection2.png" alt="sqlinjection2" border="0"></a>
 
-As you can see, the data was saved successfully, even though you have entered a SQL Query, the Web Application is protected against any query inserted in the Web Application' Database.
+As you can see, the data was saved successfully, even though you have entered a SQL query, the Web Application is protected against any query inserted in the Web Application' Database.
 
 ## Checking Database
 
