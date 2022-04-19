@@ -36,7 +36,7 @@ _1c. Click on "**posts.**"_
 
 <a href="https://ibb.co/ScmXTF0"><img src="https://i.ibb.co/T10BX9R/sqlinjection3.png" alt="sqlinjection3" border="0"></a>
 
-**_With this project, you avoided an SQL query that has the intention of renaming the post table where it's the information was not succeeded._**
+**_With this project, you avoided an SQL query that could be executed in the Database making issues like data erasing, data leaking, etc._**
 
 ## Applied Code to Protection
 
