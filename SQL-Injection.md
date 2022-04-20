@@ -16,7 +16,7 @@ _In this section, you will learn how to protect a post-type application from mal
 
 <a href="https://ibb.co/6H5NxZG"><img src="https://i.ibb.co/8rVXpBG/sqlinjection1.png" alt="sqlinjection1" border="0"></a>
 
-5. Click on "Submit"
+5. Click on "Submit".
 
 <a href="https://ibb.co/vPcq8Lr"><img src="https://i.ibb.co/yyNPJgM/sqlinjection2.png" alt="sqlinjection2" border="0"></a>
 
